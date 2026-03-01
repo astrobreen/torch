@@ -1,0 +1,30 @@
+# Secrets — never commit
+.env
+
+# Local tool config
+.claude/
+dev.sh
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+*.egg-info/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+frontend/dist/
+
+# Docker
+*.log
+
+# macOS
+.DS_Store
+
+# Certs (generated on server)
+nginx/certs/
